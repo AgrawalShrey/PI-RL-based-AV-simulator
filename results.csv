@@ -1,0 +1,29 @@
+scenario,planner,finished_pct,crashed_pct,speed_mps,lane_changes,braking_caused_mps2,peak_sideways_mps2,score_per_minute
+Familiar traffic,IDM only,100.0,0.0,11.321,0.0,0.182,0.206,-49.318
+Familiar traffic,Learning only,100.0,0.0,15.985,3.64,0.852,1.678,-25.242
+Familiar traffic,IDM + MOBIL,100.0,0.0,15.784,2.46,0.303,1.519,-25.928
+Familiar traffic,Full model,100.0,0.0,15.861,2.185,0.357,1.466,-25.438
+Heavy traffic,IDM only,100.0,0.0,10.149,0.0,0.281,0.173,-57.82
+Heavy traffic,Learning only,98.5,1.5,13.814,3.555,1.303,1.594,-39.151
+Heavy traffic,IDM + MOBIL,100.0,0.0,13.794,2.89,0.69,1.619,-37.051
+Heavy traffic,Full model,100.0,0.0,13.799,2.775,0.671,1.594,-36.947
+Very mixed speeds,IDM only,98.5,0.0,8.099,0.0,0.644,0.21,-62.591
+Very mixed speeds,Learning only,100.0,0.0,16.233,4.195,0.948,1.88,-24.344
+Very mixed speeds,IDM + MOBIL,100.0,0.0,15.944,2.555,0.513,1.648,-25.252
+Very mixed speeds,Full model,100.0,0.0,16.047,2.235,0.479,1.554,-24.528
+Others change lane,IDM only,100.0,0.0,15.57,0.0,0.135,0.274,-26.238
+Others change lane,Learning only,100.0,0.0,15.603,4.87,0.884,1.831,-27.94
+Others change lane,IDM + MOBIL,100.0,0.0,15.763,2.805,0.304,1.698,-26.329
+Others change lane,Full model,100.0,0.0,15.849,2.405,0.271,1.548,-25.692
+Broken-down cars,IDM only,30.5,0.0,2.804,0.0,0.901,0.187,-92.784
+Broken-down cars,Learning only,99.0,0.5,15.377,5.46,0.674,1.853,-28.469
+Broken-down cars,IDM + MOBIL,100.0,0.0,15.508,3.43,0.314,1.702,-27.553
+Broken-down cars,Full model,100.0,0.0,15.62,3.185,0.295,1.685,-26.969
+Sudden emergency stops,IDM only,100.0,0.0,10.656,0.0,0.466,0.204,-53.627
+Sudden emergency stops,Learning only,99.5,0.5,15.777,4.165,0.915,1.754,-26.906
+Sudden emergency stops,IDM + MOBIL,100.0,0.0,15.553,2.8,0.355,1.642,-27.301
+Sudden emergency stops,Full model,100.0,0.0,15.687,2.465,0.37,1.588,-26.463
+Sharper bends,IDM only,100.0,0.0,11.255,0.0,0.194,0.307,-50.175
+Sharper bends,Learning only,98.0,2.0,14.99,3.365,1.428,1.814,-33.811
+Sharper bends,IDM + MOBIL,100.0,0.0,14.69,2.73,0.283,1.668,-32.724
+Sharper bends,Full model,100.0,0.0,14.813,2.06,0.282,1.474,-31.798
