@@ -1,0 +1,8 @@
+scenario,score_gain,margin_95pct
+Familiar traffic,0.49,0.347
+Heavy traffic,0.104,0.223
+Very mixed speeds,0.724,0.593
+Others change lane,0.638,0.509
+Broken-down cars,0.585,0.444
+Sudden emergency stops,0.839,0.354
+Sharper bends,0.926,0.318
