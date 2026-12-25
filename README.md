@@ -6,6 +6,7 @@ the others a utility score, and follows the best.
 
 ![The car choosing paths](media/drive.gif)
 
+
 Grey paths were considered, red dashed paths were rejected, and the green path was
 chosen. The animation plays at double speed. There are also two videos:
 [normal traffic](media/drive.mp4) and
